@@ -1,11 +1,8 @@
-Expense Tracker
+# 💰 Expense Tracker — Personal Finance Manager
 
-A responsive personal finance management application built using HTML, CSS, and JavaScript. Track your income and expenses, manage transactions, and visualize your spending habits.
+🌐 **Live Demo:** [View Expense Tracker](https://akshara-git-code.github.io/expense-tracker/)
 
-Live Demo
-
-[View Expense Tracker](https://akshara-git-code.github.io/expense-tracker/)
-
+A responsive personal finance management application built using HTML, CSS, and JavaScript. Track income, monitor expenses, and understand your spending habits with interactive visualizations.
  Features
 
 - Add, edit, and delete transactions
